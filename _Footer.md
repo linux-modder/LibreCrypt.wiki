@@ -1,0 +1,1 @@
+This is a open source effort all work I personally contribute is done under the AGPLv3 license.
